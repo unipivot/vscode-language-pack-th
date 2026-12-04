@@ -2,7 +2,7 @@
 	"name": "vscode-language-pack-th-by-unipivot",
 	"displayName": "Thai Language Pack for Visual Studio Code by Unipivot",
 	"description": "Language pack extension for Thai",
-	"version": "1.145.2",
+	"version": "1.149.0",
 	"publisher": "Unipivot",
 	"repository": {
 		"type": "git",
@@ -10,7 +10,7 @@
 	},
 	"license": "SEE MIT LICENSE IN LICENSE.md",
 	"engines": {
-		"vscode": "^1.145.2"
+		"vscode": "^1.149.0"
 	},
 	"icon": "languagepack.png",
 	"categories": [
@@ -237,6 +237,10 @@
 					{
 						"id": "vscode.objective-c",
 						"path": "./translations/extensions/vscode.objective-c.i18n.json"
+					},
+					{
+						"id": "vscode.pdf-preview",
+						"path": "./translations/extensions/vscode.pdf-preview.i18n.json"
 					},
 					{
 						"id": "vscode.perl",

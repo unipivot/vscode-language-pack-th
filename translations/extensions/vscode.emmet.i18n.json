@@ -9,11 +9,7 @@
 	"version": "1.0.0",
 	"contents": {
 		"bundle": {
-			"Emmet Abbreviation": "ตัวย่อ Emmet",
-			"Enter Abbreviation": "ป้อนตัวย่อ",
-			"Invalid emmet.variables field. See https://code.visualstudio.com/docs/editor/emmet#_emmet-configuration for a valid example.": "ฟิลด์ emmet.variables ไม่ถูกต้อง ดูตัวอย่างที่ถูกต้องได้ที่ https://code.visualstudio.com/docs/editor/emmet#_emmet-configuration",
-			"Invalid snippets file. See https://code.visualstudio.com/docs/editor/emmet#_using-custom-emmet-snippets for a valid example.": "ไฟล์ส่วนย่อยของโค้ดไม่ถูกต้อง ดูตัวอย่างที่ถูกต้องได้ที่ https://code.visualstudio.com/docs/editor/emmet#_using-custom-emmet-snippets",
-			"Invalid syntax profile. See https://code.visualstudio.com/docs/editor/emmet#_emmet-configuration for a valid example.": "โปรไฟล์ไวยากรณ์ไม่ถูกต้อง ดูตัวอย่างที่ถูกต้องได้ที่ https://code.visualstudio.com/docs/editor/emmet#_emmet-configuration"
+			"Enter Abbreviation": "ป้อนตัวย่อ"
 		},
 		"package": {
 			"command.balanceIn": "ลดขอบเขตการเลือก (เข้าด้านใน)",

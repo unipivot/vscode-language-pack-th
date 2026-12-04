@@ -9,8 +9,8 @@
 	"version": "1.0.0",
 	"contents": {
 		"package": {
-			"description": "มีส่วนย่อยของโค้ด การไฮไลต์ไวยากรณ์ การจับคู่วงเล็บ และการพับในไฟล์ Powershell",
-			"displayName": "พื้นฐานภาษา Powershell"
+			"description": "มีส่วนย่อยของโค้ด การไฮไลต์ไวยากรณ์ การจับคู่วงเล็บ และการพับในไฟล์ PowerShell",
+			"displayName": "พื้นฐานภาษา PowerShell"
 		}
 	}
 }
