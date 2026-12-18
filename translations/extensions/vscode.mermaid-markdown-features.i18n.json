@@ -25,6 +25,7 @@
 			"config.markdown-mermaid.controls.show.never": "ไม่แสดงตัวควบคุมเลย",
 			"config.markdown-mermaid.controls.show.onHoverOrFocus": "แสดงตัวควบคุมการซูมเมื่อวางเมาส์เหนือหรือโฟกัสไดอะแกรม",
 			"config.markdown-mermaid.darkModeTheme.description": "ธีม Mermaid เริ่มต้นสำหรับโหมดสีเข้ม",
+			"config.markdown-mermaid.interactiveEditing.enabled.description": "เปิดใช้งานการแก้ไขแบบภาพที่โต้ตอบได้สำหรับไดอะแกรมโฟลว์ชาร์ตของ Mermaid ในตัวแก้ไข Markdown",
 			"config.markdown-mermaid.languages.description": "ภาษาเริ่มต้นใน Markdown",
 			"config.markdown-mermaid.lightModeTheme.description": "ธีม Mermaid เริ่มต้นสำหรับโหมดสีอ่อน",
 			"config.markdown-mermaid.maxHeight.markdownDescription": "ความสูงสูงสุดของไดอะแกรม ต้องเป็นค่า CSS ที่มีหน่วย เช่น `80vh` หรือ `400px` เว้นว่างไว้เพื่อพยายามปรับขนาดไดอะแกรมโดยอัตโนมัติตามเนื้อหา ในตัวแก้ไข Markdown ค่าพิกเซลจะจำกัดเฉพาะความสูงเริ่มต้นของไดอะแกรมเท่านั้น และยังคงปรับขนาดให้เกินค่านี้ได้",

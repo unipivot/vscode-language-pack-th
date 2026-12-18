@@ -9,17 +9,19 @@
 	"version": "1.0.0",
 	"contents": {
 		"bundle": {
+			"({0} of {1})": "({0} จาก {1})",
+			"Close": "ปิด",
 			"Enter the password of {0}.": "ป้อนรหัสผ่านของ {0}",
 			"Find": "ค้นหา",
-			"Find in PDF": "ค้นหาใน PDF",
 			"Fit Page": "พอดีหน้า",
 			"Fit Width": "พอดีความกว้าง",
 			"Go to Page": "ไปยังหน้า",
-			"Go to a section of the document": "ไปยังส่วนหนึ่งของเอกสาร",
 			"Next Match": "รายการที่ตรงกันถัดไป",
 			"No results": "ไม่พบผลลัพธ์",
 			"PDF Page": "หน้า PDF",
 			"PDF Zoom": "การซูม PDF",
+			"Page": "หน้า",
+			"Page and Zoom": "หน้าและการซูม",
 			"Page {0}": "หน้า {0}",
 			"Page {0} of {1}": "หน้า {0} จาก {1}",
 			"Previous Match": "รายการที่ตรงกันก่อนหน้า",
@@ -29,7 +31,10 @@
 			"The file is not a valid PDF document.": "ไฟล์นี้ไม่ใช่เอกสาร PDF ที่ถูกต้อง",
 			"The password is incorrect. Enter the password of {0}.": "รหัสผ่านไม่ถูกต้อง โปรดป้อนรหัสผ่านของ {0}",
 			"This document has no page {0}.": "เอกสารนี้ไม่มีหน้า {0}",
-			"Type a page number between 1 and {0}": "พิมพ์หมายเลขหน้าระหว่าง 1 ถึง {0}",
+			"Zoom": "ซูม",
+			"Zoom In": "ซูมเข้า",
+			"Zoom Out": "ซูมออก",
+			"of {0}": "จาก {0}",
 			"{0} of {1}": "{0} จาก {1}"
 		},
 		"package": {
@@ -39,11 +44,10 @@
 			"command.findPrevious": "ค้นหาก่อนหน้า",
 			"command.goToPage": "ไปยังหน้า...",
 			"command.goToSection": "ไปยังส่วน...",
-			"command.saveAs": "บันทึกเป็น...",
 			"command.selectZoom": "เลือกระดับการซูม...",
 			"command.zoomIn": "ซูมเข้า",
 			"command.zoomOut": "ซูมออก",
-			"customEditor.accessibilityHelpContent": "ตัวอย่าง PDF แสดงหน้าของไฟล์ PDF คุณสามารถอ่านและเลือกข้อความในหน้า รวมถึงเปิดลิงก์ได้ คำสั่งของตัวอย่างอยู่ในแถบสถานะ ในชื่อเรื่องของตัวแก้ไข และใน Command Palette:\n- ค้นหา<keybinding:pdfPreview.find> ค้นหาทั้งเอกสารและแสดงจำนวนรายการที่ตรงกัน กด Enter เพื่อไปยังรายการที่ตรงกันถัดไป และกด Escape เพื่อปิดช่องค้นหา\n- ค้นหาถัดไป<keybinding:pdfPreview.findNext> และ ค้นหาก่อนหน้า<keybinding:pdfPreview.findPrevious> ค้นหาต่อจากการค้นหาล่าสุด\n- ไปยังหน้า<keybinding:pdfPreview.goToPage> ย้ายไปยังหน้าตามหมายเลขหรือป้ายชื่อของหน้า\n- ไปยังส่วน<keybinding:pdfPreview.goToSection> ย้ายไปยังส่วนหนึ่งในเค้าร่างของเอกสาร\n- เลือกระดับการซูม<keybinding:pdfPreview.selectZoom>, ซูมเข้า<keybinding:pdfPreview.zoomIn> และ ซูมออก<keybinding:pdfPreview.zoomOut> เปลี่ยนขนาดของหน้า\n- บันทึกเป็น<keybinding:workbench.action.files.saveAs> บันทึกสำเนาของไฟล์",
+			"customEditor.accessibilityHelpContent": "ตัวอย่าง PDF แสดงหน้าของไฟล์ PDF คุณสามารถอ่านและเลือกข้อความในหน้า รวมถึงเปิดลิงก์ได้ คำสั่งของตัวอย่างอยู่ในแถบสถานะ ในชื่อเรื่องของตัวแก้ไข ในแถบเครื่องมือที่ด้านล่างของตัวอย่าง และใน Command Palette:\n- ค้นหา<keybinding:pdfPreview.find> เปิดวิดเจ็ตค้นหาที่ด้านบนของตัวอย่าง ซึ่งค้นหาทั้งเอกสารและแสดงจำนวนรายการที่ตรงกัน กด Enter เพื่อไปยังรายการที่ตรงกันถัดไป กด Shift+Enter เพื่อไปยังรายการก่อนหน้า และกด Escape เพื่อปิดวิดเจ็ตค้นหา\n- ค้นหาถัดไป<keybinding:pdfPreview.findNext> และ ค้นหาก่อนหน้า<keybinding:pdfPreview.findPrevious> ค้นหาต่อจากการค้นหาล่าสุด\n- ไปยังหน้า<keybinding:pdfPreview.goToPage> ย้ายโฟกัสไปยังหมายเลขหน้าในแถบเครื่องมือ พิมพ์หมายเลขหรือป้ายชื่อของหน้าแล้วกด Enter เพื่อไปยังหน้านั้น หรือกด Escape เพื่อกลับไปยังเอกสาร\n- ไปยังสัญลักษณ์ในตัวแก้ไข<keybinding:workbench.action.gotoSymbol> แสดงรายการส่วนต่างๆ ในเค้าร่างของเอกสารและย้ายไปยังส่วนที่คุณเลือก ไปยังส่วน ในชื่อเรื่องของตัวแก้ไขก็ทำงานเช่นเดียวกัน มุมมองเค้าร่างและเบรดครัมบ์ก็แสดงส่วนต่างๆ ด้วย พร้อมกับส่วนของหน้าปัจจุบัน\n- เลือกระดับการซูม<keybinding:pdfPreview.selectZoom>, ซูมเข้า<keybinding:pdfPreview.zoomIn> และ ซูมออก<keybinding:pdfPreview.zoomOut> เปลี่ยนขนาดของหน้า ซึ่งมีอยู่ในแถบเครื่องมือด้วย: กด Tab จากหมายเลขหน้าเพื่อไปยังคำสั่งเหล่านี้\n- บันทึกเป็น<keybinding:workbench.action.files.saveAs> บันทึกสำเนาของไฟล์",
 			"description": "จัดเตรียมการแสดงตัวอย่างในตัวสำหรับไฟล์ PDF",
 			"displayName": "ตัวอย่าง PDF"
 		}
